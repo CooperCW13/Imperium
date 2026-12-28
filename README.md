@@ -61,7 +61,7 @@ Color: **Green**
 | Tokens in file  | 20  |
 | Tokens needed | 20  |
 
-### [All Pieces](3D_Files/All_Pieces.stl)
+### [All Pieces](3D_Files/All_pieces.stl)
 This contains every piece in one file. This isn't necessary to print.
 
 ### [Capitals](3D_Files/Capitals.stl)
@@ -80,7 +80,7 @@ Color: **Gray**
 | Tokens in file  | 10  |
 | Tokens needed | 10  |
 
-### [Coal Mines](3D_Files/Coal_Mines.stl)
+### [Coal Mines](3D_Files/Coal_mines.stl)
 Color: **Black**
 
 | Print quantity | 1 |
@@ -96,7 +96,7 @@ Colors: Print in a **different color** each time for each country. Colors **don'
 | Tokens in file  | 5  |
 | Tokens needed | 25  |
 
-### [Gold Mines](3D_Files/Gold_Mines.stl)
+### [Gold Mines](3D_Files/Gold_mines.stl)
 Color: **Gold** or **Gray**
 
 | Print quantity | 1 |
@@ -104,7 +104,7 @@ Color: **Gold** or **Gray**
 | Tokens in file  | 25  |
 | Tokens needed | 25  |
 
-### [Industrial Cities](3D_Files/Industrial_Cities.stl)
+### [Industrial Cities](3D_Files/Industrial_cities.stl)
 Color: **Gray**
 
 | Print quantity | 1 |
@@ -113,7 +113,7 @@ Color: **Gray**
 | Tokens needed | 10  |
 
 
-### [Military Bases](3D_Files/Military_Bases.stl)
+### [Military Bases](3D_Files/Military_bases.stl)
 Color: **Green**
 
 | Print quantity | 1 |
@@ -121,7 +121,7 @@ Color: **Green**
 | Tokens in file  | 25  |
 | Tokens needed | 25  |
 
-### [Natural Gas Drills](3D_Files/Natural_Gas_Drills.stl)
+### [Natural Gas Drills](3D_Files/Natural_gas_drills.stl)
 Color: **Black**
 
 | Print quantity | 2 |
@@ -139,7 +139,7 @@ Color: **Red**
 | Tokens needed | 25  |
 
 
-### [Oil Jacks](3D_Files/Oil_Jacks.stl)
+### [Oil Jacks](3D_Files/Oil_jacks.stl)
 Color: **Black**
 
 | Print quantity | 2 |
