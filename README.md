@@ -1,11 +1,165 @@
 # Imperium
-Cesar's game files: these are all the items I made for Imperium. Relevant information for each file is detailed below.
-DM me if you have any questions.
+Cesar's game files: these are all the items I made for Imperium. Information for each file is detailed below.
 
-Rulesheet
-==========
+Aside from the included files, a world map, somewhere to tally each country's resources, and dice are needed for gameplay.
+
+If you have any questions, either create a pull request or give them to Cesar to ask me.
+
+## Rulesheet
 This is meant to be printed double-sided on letter paper and folded hamburger-style.
 
-Money
-==========
-I printed the money on colored pastel paper and cut each lengthwise.
+## Money
+I printed the money on colored pastel paper with a different color for each denomination (the colors I chose were inspired by Monopoly money), but obviously these colors are optional:
+
+ - $1,000: White
+ - $10,000: Pink
+ - $100,000: Yellow
+ - $1,000,000: Green
+ - $10,000,000: Blue
+ - $100,000,000: Yellow
+ - $1,000,000,000: Orange
+ - $10,000,000,000: Purple
+ - $100,000,000,000: White/Gray
+ 
+I printed ten pages of each denomination (with the exception of $100 billion, of which I printed two), which I then cut into 100 notes in each denomination.
+
+This created, in total:
+- **82** pages
+- **820** banknotes
+
+## 3D-printed game tokens
+
+My printer has a maximum build volume of 150mm x 150mm x 150mm, so I designed the files around that. I included the file containing one of each token if you want to rearrange them optimally for your printer. The files are not sliced.
+
+The quantities of each token are designed for five players. Print more as needed.
+
+I used five colors of filament:
+- **Black** (resources)
+- **Gray** (cities)
+- **White** (capitals)
+- **Red** (armaments)
+- **Green** (for bases)
+- **Gold** (optional - I didn't use it)(gold mines)
+
+ These are the filaments I used - they're reasonably priced for PLA:
+ - https://www.microcenter.com/product/692941/inland-175mm-pla-basic-3d-printer-filament-1kg-(22lbs)-cardboard-spool-4-colors-starter-pack-(black,-white,-gray,-true-red)
+ - https://www.microcenter.com/product/638640/inland-175mm-pla-3d-printer-filament-10-kg-(22-lbs)-cardboard-spool-military-green
+
+Below is relevant information for each file in the "3D Files" folder.
+
+Each file will be listed and include the color of filament to use and a table containing the number of tokens in the file, the number of tokens needed for gameplay with five players, and the number of times the file must be printed (on top). An example is below:
+
+| Print quantity | Ex. 2 |
+| ------------- | ------------- |
+| Tokens in file  | Ex. 25  |
+| Tokens needed | Ex. 50  |
+
+### "Airbases.stl"
+Color: **Green**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 20  |
+| Tokens needed | 20  |
+
+### "All pieces.stl"
+This contains every piece in one file. This isn't necessary to print.
+
+### "Capitals.stl"
+Color: **White**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 5  |
+| Tokens needed | 5  |
+
+### "Cities.stl"
+Color: **Gray**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 10  |
+| Tokens needed | 10  |
+
+### "Coal Mines.stl"
+Color: **Black**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 25  |
+| Tokens needed | 25  |
+
+### "Embassies.stl"
+Colors: Print in a **different color** each time for each country. Colors **don't matter** as long as they're different.
+
+| Print quantity | 5 |
+| ------------- | ------------- |
+| Tokens in file  | 5  |
+| Tokens needed | 25  |
+
+### "Gold Mines.stl"
+Color: **Gold** or **Gray**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 25  |
+| Tokens needed | 25  |
+
+### "Industrial Cities.stl"
+Color: **Gray**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 10  |
+| Tokens needed | 10  |
+
+
+### "Military Bases.stl"
+Color: **Green**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 25  |
+| Tokens needed | 25  |
+
+### "Natural Gas drills.stl"
+Color: **Black**
+
+| Print quantity | 2 |
+| ------------- | ------------- |
+| Tokens in file  | 25  |
+| Tokens needed | 50  |
+
+
+### "Nukes.stl"
+Color: **Red**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 25  |
+| Tokens needed | 25  |
+
+
+### "Oil jacks.stl"
+Color: **Black**
+
+| Print quantity | 2 |
+| ------------- | ------------- |
+| Tokens in file  | 25  |
+| Tokens needed | 50  |
+
+### "Tankers.stl"
+Color: **Black**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 40  |
+| Tokens needed | 40  |
+
+### "Troops.stl"
+Color: **Red**
+
+| Print quantity | 2 |
+| ------------- | ------------- |
+| Tokens in file  | 25  |
+| Tokens needed | 50  |
