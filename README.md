@@ -135,10 +135,10 @@ Color: **Black**
 ### [Nukes](3D_Files/Nukes.stl)
 Color: **Red**
 
-| Print quantity | 1 |
+| Print quantity | 2 |
 | ------------- | ------------- |
 | Tokens in file  | 25  |
-| Tokens needed | 25  |
+| Tokens needed | 50  |
 
 
 ### [Oil Jacks](3D_Files/Oil_jacks.stl)
@@ -160,7 +160,15 @@ Color: **Black**
 ### [Troops](3D_Files/Troops.stl)
 Color: **Red**
 
-| Print quantity | 2 |
+| Print quantity | 4 |
 | ------------- | ------------- |
 | Tokens in file  | 25  |
-| Tokens needed | 50  |
+| Tokens needed | 100  |
+
+### [Warships](3D_Files/Warships.stl)
+Color: **Red**
+
+| Print quantity | 1 |
+| ------------- | ------------- |
+| Tokens in file  | 27  |
+| Tokens needed | 25  |
