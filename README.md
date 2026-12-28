@@ -21,7 +21,7 @@ I printed the money on colored pastel paper with a different color for each deno
  - $10,000,000,000: **Purple**
  - $100,000,000,000: **White/Gray**
 
-[This](https://www.walmart.com/ip/Pen-Gear-Assorted-Pastel-Copy-Paper-8-5-x-11-20-lb-100-Sheets/15099766928?) is the paper I used. It doesn't include orange; I used orange paper that I happened to have. I used regular white copy paper for the $1000 and $10<sup>11</sup> pages.
+[This](https://www.walmart.com/ip/Pen-Gear-Assorted-Pastel-Copy-Paper-8-5-x-11-20-lb-100-Sheets/15099766928?) is the paper I used. It doesn't include orange; I used orange paper that I happened to have. I used regular white letter paper for the $1000 and $10<sup>11</sup> pages.
 
 I printed ten pages of each denomination (with the exception of $100 billion, of which I printed two), which I then cut into 100 notes in each denomination.
 
@@ -64,7 +64,7 @@ Color: **Green**
 | Tokens needed | 20  |
 
 ### [All Pieces](3D_Files/All_pieces.stl)
-This contains every piece in one file. This isn't necessary to print.
+This contains every piece in one file. It isn't necessary to print.
 
 ### [Capitals](3D_Files/Capitals.stl)
 Color: **White**
