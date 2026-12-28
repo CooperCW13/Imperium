@@ -11,15 +11,15 @@ This is meant to be printed double-sided on letter paper and folded hamburger-st
 ## [Money](Imperium_Money.pdf)
 I printed the money on colored pastel paper with a different color for each denomination (the colors I chose were inspired by Monopoly money), but obviously these colors are optional:
 
- - $1,000: White
- - $10,000: Pink
- - $100,000: Yellow
- - $1,000,000: Green
- - $10,000,000: Blue
- - $100,000,000: Yellow
- - $1,000,000,000: Orange
- - $10,000,000,000: Purple
- - $100,000,000,000: White/Gray
+ - $1,000: **White**
+ - $10,000: **Pink**
+ - $100,000: **Yellow**
+ - $1,000,000: **Green**
+ - $10,000,000: **Blue**
+ - $100,000,000: **Yellow**
+ - $1,000,000,000: **Orange**
+ - $10,000,000,000: **Purple**
+ - $100,000,000,000: **White/Gray**
  
 I printed ten pages of each denomination (with the exception of $100 billion, of which I printed two), which I then cut into 100 notes in each denomination.
 
