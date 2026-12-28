@@ -3,7 +3,7 @@ Cesar's game files: these are all the items I made for Imperium. Information for
 
 Aside from the included files, a world map, somewhere to tally each country's resources, and dice are needed for gameplay.
 
-If you have any questions, either email me (address in bio) or ask Cesar.
+If you have any questions, either email me (address in [bio](https://github.com/CooperCW13)) or ask Cesar.
 
 ## [Rulesheet](Imperium_Rules.pdf)
 This is meant to be printed double-sided on letter paper and folded hamburger-style.
@@ -20,7 +20,9 @@ I printed the money on colored pastel paper with a different color for each deno
  - $1,000,000,000: **Orange**
  - $10,000,000,000: **Purple**
  - $100,000,000,000: **White/Gray**
- 
+
+[This](https://www.walmart.com/ip/Pen-Gear-Assorted-Pastel-Copy-Paper-8-5-x-11-20-lb-100-Sheets/15099766928?) is the paper I used. It doesn't include orange; I used orange paper that I happened to have. I used regular white copy paper for the $1000 and $10<sup>11</sup> pages.
+
 I printed ten pages of each denomination (with the exception of $100 billion, of which I printed two), which I then cut into 100 notes in each denomination.
 
 This created, in total:
