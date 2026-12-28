@@ -3,12 +3,12 @@ Cesar's game files: these are all the items I made for Imperium. Information for
 
 Aside from the included files, a world map, somewhere to tally each country's resources, and dice are needed for gameplay.
 
-If you have any questions, either create a pull request or give them to Cesar to ask me.
+If you have any questions, either create a pull request or ask Cesar.
 
-## Rulesheet
+## [Rulesheet](Imperium_Rules.pdf)
 This is meant to be printed double-sided on letter paper and folded hamburger-style.
 
-## Money
+## [Money](Imperium_Money.pdf)
 I printed the money on colored pastel paper with a different color for each denomination (the colors I chose were inspired by Monopoly money), but obviously these colors are optional:
 
  - $1,000: White
@@ -27,8 +27,7 @@ This created, in total:
 - **82** pages
 - **820** banknotes
 
-## 3D-printed game tokens
-
+## [3D-printed game tokens](3D_Files)
 My printer has a maximum build volume of 150mm x 150mm x 150mm, so I designed the files around that. I included the file containing one of each token if you want to rearrange them optimally for your printer. The files are not sliced.
 
 The quantities of each token are designed for five players. Print more as needed.
@@ -54,7 +53,7 @@ Each file will be listed and include the color of filament to use and a table co
 | Tokens in file  | Ex. 25  |
 | Tokens needed | Ex. 50  |
 
-### "Airbases.stl"
+### [Airbases](3D_Files/Airbases.stl)
 Color: **Green**
 
 | Print quantity | 1 |
@@ -62,10 +61,10 @@ Color: **Green**
 | Tokens in file  | 20  |
 | Tokens needed | 20  |
 
-### "All pieces.stl"
+### [All Pieces](3D_Files/All_Pieces.stl)
 This contains every piece in one file. This isn't necessary to print.
 
-### "Capitals.stl"
+### [Capitals](3D_Files/Capitals.stl)
 Color: **White**
 
 | Print quantity | 1 |
@@ -73,7 +72,7 @@ Color: **White**
 | Tokens in file  | 5  |
 | Tokens needed | 5  |
 
-### "Cities.stl"
+### [Cities](3D_Files/Cities.stl)
 Color: **Gray**
 
 | Print quantity | 1 |
@@ -81,7 +80,7 @@ Color: **Gray**
 | Tokens in file  | 10  |
 | Tokens needed | 10  |
 
-### "Coal Mines.stl"
+### [Coal Mines](3D_Files/Coal_Mines.stl)
 Color: **Black**
 
 | Print quantity | 1 |
@@ -89,7 +88,7 @@ Color: **Black**
 | Tokens in file  | 25  |
 | Tokens needed | 25  |
 
-### "Embassies.stl"
+### [Embassies](3D_Files/Embassies.stl)
 Colors: Print in a **different color** each time for each country. Colors **don't matter** as long as they're different.
 
 | Print quantity | 5 |
@@ -97,7 +96,7 @@ Colors: Print in a **different color** each time for each country. Colors **don'
 | Tokens in file  | 5  |
 | Tokens needed | 25  |
 
-### "Gold Mines.stl"
+### [Gold Mines](3D_Files/Gold_Mines.stl)
 Color: **Gold** or **Gray**
 
 | Print quantity | 1 |
@@ -105,7 +104,7 @@ Color: **Gold** or **Gray**
 | Tokens in file  | 25  |
 | Tokens needed | 25  |
 
-### "Industrial Cities.stl"
+### [Industrial Cities](3D_Files/Industrial_Cities.stl)
 Color: **Gray**
 
 | Print quantity | 1 |
@@ -114,7 +113,7 @@ Color: **Gray**
 | Tokens needed | 10  |
 
 
-### "Military Bases.stl"
+### [Military Bases](3D_Files/Military_Bases.stl)
 Color: **Green**
 
 | Print quantity | 1 |
@@ -122,7 +121,7 @@ Color: **Green**
 | Tokens in file  | 25  |
 | Tokens needed | 25  |
 
-### "Natural Gas drills.stl"
+### [Natural Gas Drills](3D_Files/Natural_Gas_Drills.stl)
 Color: **Black**
 
 | Print quantity | 2 |
@@ -131,7 +130,7 @@ Color: **Black**
 | Tokens needed | 50  |
 
 
-### "Nukes.stl"
+### [Nukes](3D_Files/Nukes.stl)
 Color: **Red**
 
 | Print quantity | 1 |
@@ -140,7 +139,7 @@ Color: **Red**
 | Tokens needed | 25  |
 
 
-### "Oil jacks.stl"
+### [Oil Jacks](3D_Files/Oil_Jacks.stl)
 Color: **Black**
 
 | Print quantity | 2 |
@@ -148,7 +147,7 @@ Color: **Black**
 | Tokens in file  | 25  |
 | Tokens needed | 50  |
 
-### "Tankers.stl"
+### [Tankers](3D_Files/Tankers.stl)
 Color: **Black**
 
 | Print quantity | 1 |
@@ -156,7 +155,7 @@ Color: **Black**
 | Tokens in file  | 40  |
 | Tokens needed | 40  |
 
-### "Troops.stl"
+### [Troops](3D_Files/Troops.stl)
 Color: **Red**
 
 | Print quantity | 2 |
