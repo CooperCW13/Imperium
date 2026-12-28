@@ -28,7 +28,7 @@ This created, in total:
 - **820** banknotes
 
 ## [3D-printed game tokens](3D_Files)
-My printer has a maximum build volume of 150mm x 150mm x 150mm, so I designed the files around that. I included the file containing one of each token if you want to rearrange them optimally for your printer. The files are not sliced.
+My printer has a maximum build volume of 150mm x 150mm x 150mm, so I designed the files around that. I included the [file](3D_Files/All_pieces.stl) containing one of each token if you want to rearrange them optimally for your printer. The files are not sliced.
 
 The quantities of each token are designed for five players. Print more as needed.
 
