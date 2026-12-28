@@ -3,7 +3,7 @@ Cesar's game files: these are all the items I made for Imperium. Information for
 
 Aside from the included files, a world map, somewhere to tally each country's resources, and dice are needed for gameplay.
 
-If you have any questions, either create a pull request or ask Cesar.
+If you have any questions, either start a discussion or ask Cesar.
 
 ## [Rulesheet](Imperium_Rules.pdf)
 This is meant to be printed double-sided on letter paper and folded hamburger-style.
